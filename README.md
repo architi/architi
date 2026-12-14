@@ -9,7 +9,7 @@ making them faster, cleaner, and less embarrassing than the first version.
 - getting into open source, and looking for a first good issue
 
 ### A thing I'm weirdly proud of
-At the India Meteorological Department, I took a flood-risk map from loading in
+At the India Meteorological Department, I took a flood-risk map from loading time
 **~8 minutes to under 4 seconds**. It's been months and I still bring it up.
 
 ### Stack
