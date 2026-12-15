@@ -1,4 +1,4 @@
-# Hey, I'm Architi Dadhwal
+# Hi, I'm Architi Dadhwal
 
 Full-stack developer from Delhi. I like building things that actually go live, then
 making them faster, cleaner, and less embarrassing than the first version.
