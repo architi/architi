@@ -26,7 +26,7 @@ If you maintain a Node, Express, React or TypeScript project that welcomes
 newcomers, point me at a `good first issue`. I read the contributing guide, I promise.
 
 ### Off the clock
-- Training to be a professional classical dancer on the side on weekends
+- Training to be a professional classical dancer on weekends
   
 ### Say hi
 [architidadhwal@gmail.com](mailto:architidadhwal@gmail.com) · [LinkedIn](https://linkedin.com/in/architi-dadhwal)
